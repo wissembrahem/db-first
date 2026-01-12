@@ -1,0 +1,17 @@
+COLONNE :
+id - UNSIGNED INT - PRIMARY KEY
+marca - VARCHAR(255) - NOT NULL
+modello - VARCHAR(255) - NOT NULL
+anno - YEAR - NOT NULL
+chilometraggio - UNSIGNED INT - NOT NULL
+cambio - VARCHAR(255) - NOT NULL
+descrizione - TEXT - NULL
+prezzo_eur - DECIMAL(9,2) - NOT NULL
+disponibile - TINYINT - NOT NULL
+tipologia - VARCHAR(255) - NOT NULL
+colore - VARCHAR(255) - NULL
+targa - VARCHAR(255) - NOT NULL 
+iva_inclusa - TINYINT - NOT NULL
+posti - UNSIGNED TINYINT - NOT NULL
+lunghezza_mt - DECIMAL (4,2) -NOT NULL
+larghezza_mt - DECIMAL(4,2) - NOT NULL
